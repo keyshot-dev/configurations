@@ -3534,21 +3534,6 @@ resource configservice_label collections_share_related_collections_no_search_res
   ]
 }
 
-resource configservice_label collections_admin_tab {
-  key = 'COLLECTIONS_ADMIN_TAB'
-  group = 'Collections'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'All collections'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Alle collections'
-      language_id = data.language.danish.id
-    }
-  ]
-}
 
 resource configservice_label collections_admin_search {
   key = 'COLLECTIONS_ADMIN_SEARCH'
@@ -3582,21 +3567,6 @@ resource configservice_label collections_admin_unknown_owner {
   ]
 }
 
-resource configservice_label collections_admin_asset_count {
-  key = 'COLLECTIONS_ADMIN_ASSET_COUNT'
-  group = 'Collections'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = '{{count}} assets'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = '{{count}} assets'
-      language_id = data.language.danish.id
-    }
-  ]
-}
 
 resource configservice_label collections_admin_no_collections {
   key = 'COLLECTIONS_ADMIN_NO_COLLECTIONS'
@@ -3614,21 +3584,6 @@ resource configservice_label collections_admin_no_collections {
   ]
 }
 
-resource configservice_label collections_admin_actions {
-  key = 'COLLECTIONS_ADMIN_ACTIONS'
-  group = 'Collections'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Collection actions'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Handlinger for collection'
-      language_id = data.language.danish.id
-    }
-  ]
-}
 
 resource configservice_label collections_admin_move {
   key = 'COLLECTIONS_ADMIN_MOVE'
@@ -4265,6 +4220,72 @@ resource configservice_label collections_admin_column_actions {
     },
     {
       default_translation = 'Handlinger'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+
+resource configservice_label collections_admin_column_recipient {
+  key = 'COLLECTIONS_ADMIN_COLUMN_RECIPIENT'
+  group = 'Collections'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Recipient'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Modtager'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label collections_admin_column_permission {
+  key = 'COLLECTIONS_ADMIN_COLUMN_PERMISSION'
+  group = 'Collections'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Permission'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Rettighed'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+
+resource configservice_label collections_admin_column_start_date {
+  key = 'COLLECTIONS_ADMIN_COLUMN_START_DATE'
+  group = 'Collections'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Start date'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Startdato'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label collections_admin_column_end_date {
+  key = 'COLLECTIONS_ADMIN_COLUMN_END_DATE'
+  group = 'Collections'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'End date'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Slutdato'
       language_id = data.language.danish.id
     }
   ]
