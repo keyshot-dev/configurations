@@ -4068,11 +4068,11 @@ resource configservice_label collections_admin_remove_assets_confirm_title {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Remove assets?'
+      default_translation = 'Remove assets'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Fjern assets?'
+      default_translation = 'Fjern assets'
       language_id = data.language.danish.id
     }
   ]
