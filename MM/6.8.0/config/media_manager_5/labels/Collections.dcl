@@ -4200,7 +4200,7 @@ resource configservice_label collections_admin_select_collection {
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Vælg en samling for at se detaljerne'
+      default_translation = 'Vælg en collection for at se detaljerne'
       language_id = data.language.danish.id
     }
   ]
@@ -4216,7 +4216,7 @@ resource configservice_label collections_admin_tooltip {
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Administrer alle samlinger i DAM, også dem der ejes af andre brugere'
+      default_translation = 'Administrer alle collections i DAM, også dem der ejes af andre brugere'
       language_id = data.language.danish.id
     }
   ]
@@ -4232,7 +4232,7 @@ resource configservice_label collections_admin_refresh {
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Genindlæs samlinger'
+      default_translation = 'Genindlæs collections'
       language_id = data.language.danish.id
     }
   ]
