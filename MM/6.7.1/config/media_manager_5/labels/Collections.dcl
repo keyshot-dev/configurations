@@ -4253,3 +4253,19 @@ resource configservice_label collections_admin_column_created {
     }
   ]
 }
+
+resource configservice_label collections_admin_column_actions {
+  key = 'COLLECTIONS_ADMIN_COLUMN_ACTIONS'
+  group = 'Collections'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Actions'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Handlinger'
+      language_id = data.language.danish.id
+    }
+  ]
+}
