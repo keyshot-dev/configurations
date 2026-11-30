@@ -4046,22 +4046,6 @@ resource configservice_label collections_admin_load_more {
   ]
 }
 
-resource configservice_label collections_admin_remove_selected_assets {
-  key = 'COLLECTIONS_ADMIN_REMOVE_SELECTED_ASSETS'
-  group = 'Collections'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Remove from collection ({{count}})'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Fjern fra collection ({{count}})'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
 resource configservice_label collections_admin_remove_assets {
   key = 'COLLECTIONS_ADMIN_REMOVE_ASSETS'
   group = 'Collections'
