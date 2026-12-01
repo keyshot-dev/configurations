@@ -4087,11 +4087,11 @@ resource configservice_label collections_admin_sub_collections {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Sub-collections'
+      default_translation = 'Sub collections'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Under-collections'
+      default_translation = 'Sub-collections'
       language_id = data.language.danish.id
     }
   ]
