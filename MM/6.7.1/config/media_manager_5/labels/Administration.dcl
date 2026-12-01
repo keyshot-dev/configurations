@@ -3025,6 +3025,22 @@ resource configservice_label administration_tools_section_label_workflows {
   ]
 }
 
+resource configservice_label administration_tools_section_label_collections {
+  key = 'ADMINISTRATION_TOOLS_SECTION_LABEL_COLLECTIONS'
+  group = 'administration-tools'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Collections'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Collections'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label administration_tools_section_label_logs_and_status {
   key = 'ADMINISTRATION_TOOLS_SECTION_LABEL_LOGS_AND_STATUS'
   group = 'administration-tools'
