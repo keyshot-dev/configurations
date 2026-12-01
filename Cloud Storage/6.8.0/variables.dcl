@@ -1,6 +1,6 @@
 variable whitelisted_upload_urls {
     type = "string"
-    description = "The URLs that LegacyService may upload assets from, e.g. where cloud renders are pushed from and the frontends that move assets between workspaces. The value must be a valid JSON array with values enclosed in double-quotes"
+    description = "The URLs that LegacyService may upload assets from, e.g. where cloud renders are pushed from and the API URL of the asset streamer that assets are moved between workspaces with. The value must be a valid JSON array with values enclosed in double-quotes"
     default = "[]"
 }
 
