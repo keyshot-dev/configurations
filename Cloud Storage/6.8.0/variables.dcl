@@ -1,7 +1,7 @@
-variable cloud_rendering_files_url {
+variable whitelisted_upload_urls {
     type = "string"
-    description = "The URL that cloud renders are pushed from"
-    default = "TODO"
+    description = "The URLs that LegacyService may upload assets from, e.g. where cloud renders are pushed from and the frontends that move assets between workspaces. The value must be a valid JSON array with values enclosed in double-quotes"
+    default = "[]"
 }
 
 variable environment_type {
