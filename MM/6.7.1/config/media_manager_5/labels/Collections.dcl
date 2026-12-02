@@ -3617,6 +3617,22 @@ resource configservice_label collections_admin_transfer_ownership {
   ]
 }
 
+resource configservice_label collections_admin_transfer_ownership_top_level_only {
+  key = 'COLLECTIONS_ADMIN_TRANSFER_OWNERSHIP_TOP_LEVEL_ONLY'
+  group = 'Collections'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Only top-level collections can be transferred'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Kun collections på øverste niveau kan overdrages'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label collections_admin_move_title {
   key = 'COLLECTIONS_ADMIN_MOVE_TITLE'
   group = 'Collections'
@@ -4071,11 +4087,11 @@ resource configservice_label collections_admin_sub_collections {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Sub-collections'
+      default_translation = 'Sub collections'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Under-collections'
+      default_translation = 'Sub-collections'
       language_id = data.language.danish.id
     }
   ]
