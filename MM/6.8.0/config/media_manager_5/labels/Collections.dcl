@@ -3627,7 +3627,7 @@ resource configservice_label collections_admin_transfer_ownership_top_level_only
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Kun samlinger på øverste niveau kan overdrages'
+      default_translation = 'Kun collections på øverste niveau kan overdrages'
       language_id = data.language.danish.id
     }
   ]
