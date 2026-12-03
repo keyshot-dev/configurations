@@ -1871,3 +1871,35 @@ resource configservice_label embedded_oauth_login_unavailable_description {
     }
   ]
 }
+
+resource configservice_label keyshot_sign_in_failed_title {
+  key = 'KEYSHOT_SIGN_IN_FAILED_TITLE'
+  group = 'Authentication'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Couldn\'t sign in'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Kunne ikke logge ind'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label keyshot_sign_in_failed_message {
+  key = 'KEYSHOT_SIGN_IN_FAILED_MESSAGE'
+  group = 'Authentication'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Your KeyShot account doesn\'t have access here. Contact your administrator.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Din KeyShot-konto har ikke adgang her. Kontakt din administrator.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
