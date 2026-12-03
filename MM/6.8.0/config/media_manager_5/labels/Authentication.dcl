@@ -1894,11 +1894,11 @@ resource configservice_label keyshot_sign_in_failed_message {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Your KeyShot account doesn\'t have access here. Contact your administrator.'
+      default_translation = 'We couldn\'t sign you in with your KeyShot account. Try refreshing the page. If that doesn\'t help, please contact KeyShot Support.'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Din KeyShot-konto har ikke adgang her. Kontakt din administrator.'
+      default_translation = 'Vi kunne ikke logge dig ind med din KeyShot-konto. Prøv at opdatere siden. Hvis det ikke hjælper, bedes du kontakte KeyShot Support.'
       language_id = data.language.danish.id
     }
   ]
