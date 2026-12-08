@@ -1200,6 +1200,38 @@ resource configservice_label copy_to_workspace_failed {
   ]
 }
 
+resource configservice_label copy_to_workspace_source_rejected {
+  key = 'COPY_TO_WORKSPACE_SOURCE_REJECTED'
+  group = 'Upload'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = '{{name}} could not be copied, because its file could not be read.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = '{{name}} kunne ikke kopieres, fordi filen ikke kunne læses.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label copy_to_workspace_transfer_failed {
+  key = 'COPY_TO_WORKSPACE_TRANSFER_FAILED'
+  group = 'Upload'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = '{{name}} could not be copied, because transferring its file failed.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = '{{name}} kunne ikke kopieres, fordi overførslen af filen mislykkedes.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label copy_to_workspace_relations_failed {
   key = 'COPY_TO_WORKSPACE_RELATIONS_FAILED'
   group = 'Upload'
