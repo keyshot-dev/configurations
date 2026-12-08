@@ -1232,6 +1232,54 @@ resource configservice_label copy_to_workspace_transfer_failed {
   ]
 }
 
+resource configservice_label copy_to_workspace_remap_failed {
+  key = 'COPY_TO_WORKSPACE_REMAP_FAILED'
+  group = 'Upload'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = '{{name}} could not be copied, because its links to other files could not be updated.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = '{{name}} kunne ikke kopieres, fordi dens links til andre filer ikke kunne opdateres.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label copy_to_workspace_unmapped_references_title {
+  key = 'COPY_TO_WORKSPACE_UNMAPPED_REFERENCES_TITLE'
+  group = 'Upload'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Links not updated'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Links ikke opdateret'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label copy_to_workspace_unmapped_references {
+  key = 'COPY_TO_WORKSPACE_UNMAPPED_REFERENCES'
+  group = 'Upload'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = '{{name}} was copied, but still links to files in the original workspace.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = '{{name}} blev kopieret, men linker stadig til filer i det oprindelige arbejdsområde.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label copy_to_workspace_relations_failed {
   key = 'COPY_TO_WORKSPACE_RELATIONS_FAILED'
   group = 'Upload'
@@ -1664,18 +1712,3 @@ resource configservice_label copy_to_workspace_storage_full {
   ]
 }
 
-resource configservice_label copy_to_workspace_unsupported_files {
-  key = 'COPY_TO_WORKSPACE_UNSUPPORTED_FILES'
-  group = 'Upload'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = '{{name}} can\'t be copied to another workspace yet, as .bip, .klf and .mtl files reference other files.'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = '{{name}} kan endnu ikke kopieres til et andet arbejdsområde, da .bip-, .klf- og .mtl-filer henviser til andre filer.'
-      language_id = data.language.danish.id
-    }
-  ]
-}
