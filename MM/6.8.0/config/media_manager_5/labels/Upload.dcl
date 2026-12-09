@@ -1270,11 +1270,11 @@ resource configservice_label copy_to_workspace_unmapped_references {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = '{{name}} was copied, but still links to files in the original workspace.'
+      default_translation = '{{name}} was copied, but some of the files it links to weren\'t copied with it.'
       language_id = data.language.english.id
     },
     {
-      default_translation = '{{name}} blev kopieret, men linker stadig til filer i det oprindelige arbejdsområde.'
+      default_translation = '{{name}} blev kopieret, men nogle af de filer, den linker til, blev ikke kopieret med.'
       language_id = data.language.danish.id
     }
   ]
