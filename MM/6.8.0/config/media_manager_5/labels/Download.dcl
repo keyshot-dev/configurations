@@ -334,6 +334,22 @@ resource configservice_label download_main_window_requested_qualities {
   ]
 }
 
+resource configservice_label download_main_window_include_related_files {
+  key = 'DOWNLOAD_MAIN_WINDOW_INCLUDE_RELATED_FILES'
+  group = 'Download'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Include related files'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Inkluder relaterede filer'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label download_main_window_custom_quality {
   key = 'DOWNLOAD_MAIN_WINDOW_CUSTOM_QUALITY'
   group = 'Download'
