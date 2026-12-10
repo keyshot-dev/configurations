@@ -1328,6 +1328,54 @@ resource configservice_label copy_to_workspace_in_progress {
   ]
 }
 
+resource configservice_label copy_to_workspace_in_progress_named {
+  key = 'COPY_TO_WORKSPACE_IN_PROGRESS_NAMED'
+  group = 'Upload'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Copying {{name}} to {{workspace}}...'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Kopierer {{name}} til {{workspace}}...'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label copy_to_workspace_in_progress_count {
+  key = 'COPY_TO_WORKSPACE_IN_PROGRESS_COUNT'
+  group = 'Upload'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Copying {{count}} {count, cardinalPlural, one {asset} other {assets}} to {{workspace}}...'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Kopierer {{count}} {count, cardinalPlural, one {asset} other {assets}} til {{workspace}}...'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label copy_to_workspace_show {
+  key = 'COPY_TO_WORKSPACE_SHOW'
+  group = 'Upload'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Show'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Vis'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label copy_folder_conflict_dialog_title {
   key = 'COPY_FOLDER_CONFLICT_DIALOG_TITLE'
   group = 'Upload'
