@@ -350,3 +350,19 @@ resource configservice_label duplicate_asset_dialog_asset_checked_out_compact_no
   ]
 }
 
+resource configservice_label duplicate_asset_dialog_asset_no_write_access_compact_notification {
+  key = 'DUPLICATE_ASSET_DIALOG_ASSET_NO_WRITE_ACCESS_COMPACT_NOTIFICATION'
+  group = 'Duplicate Assets'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Asset with ID {{assetId}} cannot be replaced because you do not have edit access to it'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Asset med id {{assetId}} kan ikke udskiftes, da du ikke har redigeringsadgang til det'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
