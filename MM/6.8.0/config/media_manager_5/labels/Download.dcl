@@ -334,6 +334,38 @@ resource configservice_label download_main_window_requested_qualities {
   ]
 }
 
+resource configservice_label download_main_window_only_this_file {
+  key = 'DOWNLOAD_MAIN_WINDOW_ONLY_THIS_FILE'
+  group = 'Download'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Only this file'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Kun denne fil'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label download_main_window_download_frames {
+  key = 'DOWNLOAD_MAIN_WINDOW_DOWNLOAD_FRAMES'
+  group = 'Download'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Download frames'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Download billeder'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label download_main_window_include_related_files {
   key = 'DOWNLOAD_MAIN_WINDOW_INCLUDE_RELATED_FILES'
   group = 'Download'
