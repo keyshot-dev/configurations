@@ -3574,11 +3574,11 @@ resource configservice_label asset_list_folder_native_download_dialog_descriptio
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'All files in this folder and its sub folders are downloaded in their original format as one zip, keeping the folder structure.'
+      default_translation = 'Downloads the folder and its sub folders as a zip in original format.'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Alle filer i denne mappe og dens undermapper downloades i originalformat som én zip-fil, med mappestrukturen bevaret.'
+      default_translation = 'Downloader mappen og dens undermapper som en zip-fil i originalformat.'
       language_id = data.language.danish.id
     }
   ]
