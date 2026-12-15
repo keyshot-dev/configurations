@@ -3594,7 +3594,7 @@ resource configservice_label asset_list_folder_native_download_dialog_related_fi
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Filer, der refereres til af assets i denne mappe eller dens undermapper, vil blive inkluderet i en separat "Relaterede assets"-mappe i ZIP-filen.'
+      default_translation = 'Filer, der refereres til af assets i denne mappe eller dens undermapper, vil blive inkluderet i en separat "Related assets"-mappe i ZIP-filen.'
       language_id = data.language.danish.id
     }
   ]
