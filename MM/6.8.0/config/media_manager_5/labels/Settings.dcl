@@ -8444,3 +8444,67 @@ resource configservice_label asset_actions_settings_filter_action_promote_draft 
     }
   ]
 }
+
+resource configservice_label settings_sso_settings_callback_path {
+  key = 'SETTINGS_SSO_SETTINGS_CALLBACK_PATH'
+  group = 'settings - sso-settings'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Callback path'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Callback-sti'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label settings_sso_settings_module_path {
+  key = 'SETTINGS_SSO_SETTINGS_MODULE_PATH'
+  group = 'settings - sso-settings'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Module path'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Modulsti'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label settings_sso_settings_start_page_url {
+  key = 'SETTINGS_SSO_SETTINGS_START_PAGE_URL'
+  group = 'settings - sso-settings'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Start page URL'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Startside-URL'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label settings_sso_settings_start_page_url_tooltip {
+  key = 'SETTINGS_SSO_SETTINGS_START_PAGE_URL_TOOLTIP'
+  group = 'settings - sso-settings'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'The KeyShot sign-in start page logins are sent to instead of Cognito, e.g. https://access.keyshot.com/start. Leave empty to send logins straight to Cognito.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'KeyShot-loginstartsiden, som logins sendes til i stedet for Cognito, f.eks. https://access.keyshot.com/start. Lad feltet stå tomt for at sende logins direkte til Cognito.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
