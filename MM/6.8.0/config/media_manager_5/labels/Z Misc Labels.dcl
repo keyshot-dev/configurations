@@ -2662,11 +2662,11 @@ resource configservice_label storage_folder_menu_download {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Download folder'
+      default_translation = 'Download'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Download mappe'
+      default_translation = 'Download'
       language_id = data.language.danish.id
     }
   ]
