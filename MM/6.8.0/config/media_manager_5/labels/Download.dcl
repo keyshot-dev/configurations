@@ -350,17 +350,49 @@ resource configservice_label download_main_window_only_this_file {
   ]
 }
 
-resource configservice_label download_main_window_download_frames {
-  key = 'DOWNLOAD_MAIN_WINDOW_DOWNLOAD_FRAMES'
+resource configservice_label download_main_window_meta_asset_download_related_files {
+  key = 'DOWNLOAD_MAIN_WINDOW_META_ASSET_DOWNLOAD_RELATED_FILES'
   group = 'Download'
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Download frames'
+      default_translation = 'Download related files'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Download billeder'
+      default_translation = 'Download relaterede filer'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label download_main_window_meta_asset_no_files_title {
+  key = 'DOWNLOAD_MAIN_WINDOW_META_ASSET_NO_FILES_TITLE'
+  group = 'Download'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Nothing to download'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Intet at downloade'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label download_main_window_meta_asset_no_files {
+  key = 'DOWNLOAD_MAIN_WINDOW_META_ASSET_NO_FILES'
+  group = 'Download'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'This asset has no files to download.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Dette asset har ingen filer at downloade.'
       language_id = data.language.danish.id
     }
   ]
