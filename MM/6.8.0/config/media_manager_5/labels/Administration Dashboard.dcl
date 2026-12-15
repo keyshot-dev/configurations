@@ -1667,3 +1667,19 @@ resource configservice_label administration_tools_analytics_chart_builder_chart_
     }
   ]
 }
+
+resource configservice_label administration_tools_dashboard_tool_dashboards {
+  key = 'ADMINISTRATION_TOOLS_DASHBOARD_TOOL_DASHBOARDS'
+  group = 'administration-tools - dashboard-tool'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Dashboards'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Dashboards'
+      language_id = data.language.danish.id
+    }
+  ]
+}
