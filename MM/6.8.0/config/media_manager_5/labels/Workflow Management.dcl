@@ -3391,3 +3391,19 @@ resource configservice_label workflow_editor_flow_editor_side_view_tags {
     }
   ]
 }
+
+resource configservice_label workflows_overview_automation_actions {
+  key = 'WORKFLOWS_OVERVIEW_AUTOMATION_ACTIONS'
+  group = 'Workflow Management'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Automation actions'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Automatiseringshandlinger'
+      language_id = data.language.danish.id
+    }
+  ]
+}
