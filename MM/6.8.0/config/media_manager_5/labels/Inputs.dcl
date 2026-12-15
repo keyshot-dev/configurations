@@ -1677,3 +1677,35 @@ resource configservice_label inputs_new_select_group_relations {
     }
   ]
 }
+
+resource configservice_label date_reference_input_main {
+  key = 'DATE_REFERENCE_INPUT_MAIN'
+  group = 'Inputs'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Date or relative time'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Dato eller relativ tid'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label date_reference_input_datetime {
+  key = 'DATE_REFERENCE_INPUT_DATETIME'
+  group = 'Inputs'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Date picker'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Datovælger'
+      language_id = data.language.danish.id
+    }
+  ]
+}
