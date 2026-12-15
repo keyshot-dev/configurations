@@ -3535,3 +3535,99 @@ resource configservice_label asset_list_open_in_keyshot_explorer {
     }
   ]
 }
+
+resource configservice_label asset_list_folder_native_menu_download {
+  key = 'ASSET_LIST_FOLDER_NATIVE_MENU_DOWNLOAD'
+  group = 'Asset List'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Download'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Download'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label asset_list_folder_native_download_dialog_title {
+  key = 'ASSET_LIST_FOLDER_NATIVE_DOWNLOAD_DIALOG_TITLE'
+  group = 'Asset List'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Download {{name}}'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Download {{name}}'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label asset_list_folder_native_download_dialog_description {
+  key = 'ASSET_LIST_FOLDER_NATIVE_DOWNLOAD_DIALOG_DESCRIPTION'
+  group = 'Asset List'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'All files in this folder and its sub folders are downloaded in their original format as one zip, keeping the folder structure.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Alle filer i denne mappe og dens undermapper downloades i originalformat som én zip-fil, med mappestrukturen bevaret.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label asset_list_folder_native_download_dialog_related_files_hint {
+  key = 'ASSET_LIST_FOLDER_NATIVE_DOWNLOAD_DIALOG_RELATED_FILES_HINT'
+  group = 'Asset List'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Related files from outside the folder go into a separate "Related assets" folder in the zip.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Relaterede filer uden for mappen lægges i en separat mappe "Related assets" i zip-filen.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label asset_list_folder_native_download_dialog_cancel {
+  key = 'ASSET_LIST_FOLDER_NATIVE_DOWNLOAD_DIALOG_CANCEL'
+  group = 'Asset List'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Cancel'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Annuller'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label asset_list_folder_native_download_dialog_download {
+  key = 'ASSET_LIST_FOLDER_NATIVE_DOWNLOAD_DIALOG_DOWNLOAD'
+  group = 'Asset List'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Download'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Download'
+      language_id = data.language.danish.id
+    }
+  ]
+}
