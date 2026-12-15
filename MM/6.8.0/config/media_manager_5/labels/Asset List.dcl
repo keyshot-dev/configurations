@@ -3574,11 +3574,11 @@ resource configservice_label asset_list_folder_native_download_dialog_descriptio
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Downloads the folder and its sub folders as a zip.'
+      default_translation = 'Download this folder and its subfolders as a ZIP file.'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Downloader mappen og dens undermapper som en zip-fil.'
+      default_translation = 'Downloader mappen og dens undermapper som en ZIP-fil.'
       language_id = data.language.danish.id
     }
   ]
@@ -3590,11 +3590,11 @@ resource configservice_label asset_list_folder_native_download_dialog_related_fi
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Related files from outside the folder go into a separate "Related assets" folder in the zip.'
+      default_translation = 'Files referenced by assets in this folder or its subfolders will be included in a separate "Related assets" folder in the ZIP.'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Relaterede filer uden for mappen lægges i en separat mappe "Related assets" i zip-filen.'
+      default_translation = 'Filer, der refereres til af assets i denne mappe eller dens undermapper, vil blive inkluderet i en separat "Relaterede assets"-mappe i ZIP-filen.'
       language_id = data.language.danish.id
     }
   ]
