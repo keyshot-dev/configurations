@@ -1213,3 +1213,35 @@ resource configservice_label asset_download_to_keyshot_studio_notification_body 
     }
   ]
 }
+
+resource configservice_label download_preparing_notification_title {
+  key = 'DOWNLOAD_PREPARING_NOTIFICATION_TITLE'
+  group = 'Download'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Preparing your download'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Forbereder din download'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label download_preparing_notification_body {
+  key = 'DOWNLOAD_PREPARING_NOTIFICATION_BODY'
+  group = 'Download'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'You can keep browsing while we prepare it. Please don\'t refresh.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Du kan fortsætte med at browse, mens vi forbereder den. Opdater ikke siden.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
