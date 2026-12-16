@@ -1028,6 +1028,70 @@ resource configservice_label share_popup_permission_edit {
   ]
 }
 
+resource configservice_label share_popup_permission_comment {
+  key = 'SHARE_POPUP_PERMISSION_COMMENT'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Can comment'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Kan kommentere'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_works_for {
+  key = 'SHARE_POPUP_LINK_WORKS_FOR'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'The link works for'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Linket virker for'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_anyone_with_account {
+  key = 'SHARE_POPUP_LINK_ANYONE_WITH_ACCOUNT'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Anyone with a KeyShot account'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Alle med en KeyShot-konto'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_people_you_invite {
+  key = 'SHARE_POPUP_LINK_PEOPLE_YOU_INVITE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'People you invite'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Personer, du inviterer'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label share_popup_invite {
   key = 'SHARE_POPUP_INVITE'
   group = 'Sharing'
