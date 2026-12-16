@@ -986,11 +986,11 @@ resource configservice_label share_popup_email_placeholder {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Email, comma separated'
+      default_translation = 'Add emails'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'E-mail, adskilt med komma'
+      default_translation = 'Tilføj e-mails'
       language_id = data.language.danish.id
     }
   ]
