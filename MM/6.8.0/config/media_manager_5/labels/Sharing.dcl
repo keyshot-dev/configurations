@@ -1044,6 +1044,22 @@ resource configservice_label share_popup_permission_comment {
   ]
 }
 
+resource configservice_label share_popup_change_link_audience {
+  key = 'SHARE_POPUP_CHANGE_LINK_AUDIENCE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Change'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Skift'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label share_popup_link_anyone {
   key = 'SHARE_POPUP_LINK_ANYONE'
   group = 'Sharing'
