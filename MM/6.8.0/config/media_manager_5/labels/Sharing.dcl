@@ -1066,11 +1066,11 @@ resource configservice_label share_popup_link_anyone {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Anyone'
+      default_translation = 'Anyone with the link'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Alle'
+      default_translation = 'Alle med linket'
       language_id = data.language.danish.id
     }
   ]
@@ -1535,22 +1535,6 @@ resource configservice_label share_request_access {
     },
     {
       default_translation = 'Anmod om adgang'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
-resource configservice_label share_request_access_again {
-  key = 'SHARE_REQUEST_ACCESS_AGAIN'
-  group = 'Sharing'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Request again'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Anmod igen'
       language_id = data.language.danish.id
     }
   ]
