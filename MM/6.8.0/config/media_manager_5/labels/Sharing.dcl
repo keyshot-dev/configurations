@@ -1098,11 +1098,11 @@ resource configservice_label share_popup_link_people_you_invite {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'People you invite'
+      default_translation = 'Only people invited'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Personer, du inviterer'
+      default_translation = 'Kun inviterede personer'
       language_id = data.language.danish.id
     }
   ]
