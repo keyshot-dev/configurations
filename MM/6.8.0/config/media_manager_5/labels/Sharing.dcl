@@ -1502,7 +1502,7 @@ resource configservice_label share_no_access_description {
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Dette element er ikke delt med den konto, du er logget ind med. Du kan bede ejeren om adgang.'
+      default_translation = 'Denne entitet er ikke delt med den konto, du er logget ind med. Du kan bede ejeren om adgang.'
       language_id = data.language.danish.id
     }
   ]
