@@ -986,11 +986,11 @@ resource configservice_label share_popup_email_placeholder {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Email, comma separated'
+      default_translation = 'Add emails'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'E-mail, adskilt med komma'
+      default_translation = 'Tilføj e-mails'
       language_id = data.language.danish.id
     }
   ]
@@ -1002,11 +1002,11 @@ resource configservice_label share_popup_permission_view {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Can view'
+      default_translation = 'can view'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Kan se'
+      default_translation = 'kan se'
       language_id = data.language.danish.id
     }
   ]
@@ -1018,11 +1018,283 @@ resource configservice_label share_popup_permission_edit {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Can edit'
+      default_translation = 'can edit'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Kan redigere'
+      default_translation = 'kan redigere'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_permission_comment {
+  key = 'SHARE_POPUP_PERMISSION_COMMENT'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'can comment'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'kan kommentere'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_change_link_audience {
+  key = 'SHARE_POPUP_CHANGE_LINK_AUDIENCE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Change'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Skift'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_anyone {
+  key = 'SHARE_POPUP_LINK_ANYONE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Anyone'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Alle'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_with_keyshot_account {
+  key = 'SHARE_POPUP_LINK_WITH_KEYSHOT_ACCOUNT'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'With a KeyShot account'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Med en KeyShot-konto'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_restricted {
+  key = 'SHARE_POPUP_LINK_RESTRICTED'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Restricted'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Begrænset'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_people_you_invite {
+  key = 'SHARE_POPUP_LINK_PEOPLE_YOU_INVITE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Only people invited'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Kun inviterede personer'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_invitation_sent_notification {
+  key = 'SHARE_INVITATION_SENT_NOTIFICATION'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Invitation sent'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Invitation sendt'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_updated_notification {
+  key = 'SHARE_UPDATED_NOTIFICATION'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Share updated'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Deling opdateret'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_error_notification_title {
+  key = 'SHARE_ERROR_NOTIFICATION_TITLE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Error'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Fejl'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_remove_access_dialog_title {
+  key = 'SHARE_REMOVE_ACCESS_DIALOG_TITLE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Remove access'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Fjern adgang'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_remove_access_dialog_content {
+  key = 'SHARE_REMOVE_ACCESS_DIALOG_CONTENT'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Are you sure you want to remove this share?'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Er du sikker på, at du vil fjerne denne deling?'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_remove_access_dialog_cancel {
+  key = 'SHARE_REMOVE_ACCESS_DIALOG_CANCEL'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Cancel'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Annuller'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_remove_access_dialog_confirm {
+  key = 'SHARE_REMOVE_ACCESS_DIALOG_CONFIRM'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Confirm'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Bekræft'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_link_not_valid_title {
+  key = 'SHARE_LINK_NOT_VALID_TITLE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Link not valid'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Linket er ikke gyldigt'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_link_not_valid_description {
+  key = 'SHARE_LINK_NOT_VALID_DESCRIPTION'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'This link has expired or is no longer valid. Please ask for a new link.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Dette link er udløbet eller ikke længere gyldigt. Bed om et nyt link.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_folder_preview_shared_by {
+  key = 'SHARE_FOLDER_PREVIEW_SHARED_BY'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Shared by {{name}}'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Delt af {{name}}'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_folder_preview_empty {
+  key = 'SHARE_FOLDER_PREVIEW_EMPTY'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'This folder is empty'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Denne mappe er tom'
       language_id = data.language.danish.id
     }
   ]
@@ -1098,11 +1370,11 @@ resource configservice_label share_popup_owner {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Owner'
+      default_translation = 'owner'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Ejer'
+      default_translation = 'ejer'
       language_id = data.language.danish.id
     }
   ]
