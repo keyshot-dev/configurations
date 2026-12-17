@@ -1066,11 +1066,11 @@ resource configservice_label share_popup_link_anyone {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Anyone'
+      default_translation = 'Anyone with the link'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Alle'
+      default_translation = 'Alle med linket'
       language_id = data.language.danish.id
     }
   ]
@@ -1471,6 +1471,166 @@ resource configservice_label asset_list_shared_with_me_empty {
     },
     {
       default_translation = 'Intet delt'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_no_access_title {
+  key = 'SHARE_NO_ACCESS_TITLE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'No access'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Ingen adgang'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_no_access_description {
+  key = 'SHARE_NO_ACCESS_DESCRIPTION'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'This {{entity}} is not shared with the signed-in account. You can ask its owner for access.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Denne entitet er ikke delt med den konto, du er logget ind med. Du kan bede ejeren om adgang.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_no_access_close {
+  key = 'SHARE_NO_ACCESS_CLOSE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Close'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Luk'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_request_access {
+  key = 'SHARE_REQUEST_ACCESS'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Request access'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Anmod om adgang'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_access_requested_title {
+  key = 'SHARE_ACCESS_REQUESTED_TITLE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Access requested'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Adgang anmodet'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_access_requested_description {
+  key = 'SHARE_ACCESS_REQUESTED_DESCRIPTION'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'The owner has been asked to share this {{entity}} with you. You will get an email once they have.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Ejeren er blevet bedt om at dele dette element med dig. Du får en e-mail, når det er sket.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_access_requests {
+  key = 'SHARE_POPUP_ACCESS_REQUESTS'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Access requests'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Adgangsanmodninger'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_access_request_approve {
+  key = 'SHARE_POPUP_ACCESS_REQUEST_APPROVE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Approve'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Godkend'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_access_request_dismiss {
+  key = 'SHARE_POPUP_ACCESS_REQUEST_DISMISS'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Dismiss'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Afvis'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_access_request_approved_notification {
+  key = 'SHARE_ACCESS_REQUEST_APPROVED_NOTIFICATION'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Access granted'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Adgang givet'
       language_id = data.language.danish.id
     }
   ]
