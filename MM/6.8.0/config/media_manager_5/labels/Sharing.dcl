@@ -1060,6 +1060,38 @@ resource configservice_label share_popup_link_anyone_with_account {
   ]
 }
 
+resource configservice_label share_popup_link_anyone {
+  key = 'SHARE_POPUP_LINK_ANYONE'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Anyone'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Alle'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_with_keyshot_account {
+  key = 'SHARE_POPUP_LINK_WITH_KEYSHOT_ACCOUNT'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'With a KeyShot account'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Med en KeyShot-konto'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label share_popup_link_people_you_invite {
   key = 'SHARE_POPUP_LINK_PEOPLE_YOU_INVITE'
   group = 'Sharing'
