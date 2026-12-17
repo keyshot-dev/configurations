@@ -1354,11 +1354,11 @@ resource configservice_label share_popup_owner {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Owner'
+      default_translation = 'owner'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Ejer'
+      default_translation = 'ejer'
       language_id = data.language.danish.id
     }
   ]
