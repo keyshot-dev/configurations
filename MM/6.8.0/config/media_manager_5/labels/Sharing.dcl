@@ -1044,22 +1044,6 @@ resource configservice_label share_popup_permission_comment {
   ]
 }
 
-resource configservice_label share_popup_link_works_for {
-  key = 'SHARE_POPUP_LINK_WORKS_FOR'
-  group = 'Sharing'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'The link works for'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Linket virker for'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
 resource configservice_label share_popup_link_anyone_with_account {
   key = 'SHARE_POPUP_LINK_ANYONE_WITH_ACCOUNT'
   group = 'Sharing'
