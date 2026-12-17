@@ -1578,11 +1578,11 @@ resource configservice_label share_access_requested_description {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'The owner has been asked to share this {{entity}} with you; open the link again once they have.'
+      default_translation = 'The owner has been asked to share this {{entity}} with you. You will get an email once they have.'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Ejeren er blevet bedt om at dele dette element med dig; åbn linket igen, når det er sket.'
+      default_translation = 'Ejeren er blevet bedt om at dele dette element med dig. Du får en e-mail, når det er sket.'
       language_id = data.language.danish.id
     }
   ]
