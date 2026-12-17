@@ -1044,22 +1044,6 @@ resource configservice_label share_popup_permission_comment {
   ]
 }
 
-resource configservice_label share_popup_link_anyone_with_account {
-  key = 'SHARE_POPUP_LINK_ANYONE_WITH_ACCOUNT'
-  group = 'Sharing'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Anyone with a KeyShot account'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Alle med en KeyShot-konto'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
 resource configservice_label share_popup_link_anyone {
   key = 'SHARE_POPUP_LINK_ANYONE'
   group = 'Sharing'
@@ -1087,6 +1071,22 @@ resource configservice_label share_popup_link_with_keyshot_account {
     },
     {
       default_translation = 'Med en KeyShot-konto'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label share_popup_link_restricted {
+  key = 'SHARE_POPUP_LINK_RESTRICTED'
+  group = 'Sharing'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'Restricted'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Begrænset'
       language_id = data.language.danish.id
     }
   ]
