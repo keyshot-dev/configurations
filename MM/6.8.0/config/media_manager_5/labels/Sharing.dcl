@@ -1002,11 +1002,11 @@ resource configservice_label share_popup_permission_view {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Can view'
+      default_translation = 'can view'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Kan se'
+      default_translation = 'kan se'
       language_id = data.language.danish.id
     }
   ]
@@ -1018,11 +1018,11 @@ resource configservice_label share_popup_permission_edit {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Can edit'
+      default_translation = 'can edit'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Kan redigere'
+      default_translation = 'kan redigere'
       language_id = data.language.danish.id
     }
   ]
@@ -1034,11 +1034,11 @@ resource configservice_label share_popup_permission_comment {
   product_id = resource.configservice_product.media_manager_5.id
   default_label_values = [
     {
-      default_translation = 'Can comment'
+      default_translation = 'can comment'
       language_id = data.language.english.id
     },
     {
-      default_translation = 'Kan kommentere'
+      default_translation = 'kan kommentere'
       language_id = data.language.danish.id
     }
   ]
