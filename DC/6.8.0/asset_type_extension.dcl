@@ -36,6 +36,7 @@ resource asset_type_extension id_arw {
 resource asset_type_extension id_asm {
     extension = 'asm'
     asset_type = 'Cad'
+    supports_version_suffix = true
 }
 
 resource asset_type_extension id_avi {
@@ -466,6 +467,7 @@ resource asset_type_extension id_prproj {
 resource asset_type_extension id_prt {
     extension = 'prt'
     asset_type = 'Cad'
+    supports_version_suffix = true
 }
 
 resource asset_type_extension id_ps {
