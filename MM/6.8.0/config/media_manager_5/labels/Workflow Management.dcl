@@ -126,38 +126,6 @@ resource configservice_label workflow_workflow_item_details_edit {
   ]
 }
 
-resource configservice_label workflow_editor_workflow_confirmation_dialog_cancel {
-  key = 'WORKFLOW_EDITOR_WORKFLOW_CONFIRMATION_DIALOG_CANCEL'
-  group = 'Workflow Management'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Cancel'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Annullér'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
-resource configservice_label workflow_editor_workflow_confirmation_dialog_confirm {
-  key = 'WORKFLOW_EDITOR_WORKFLOW_CONFIRMATION_DIALOG_CONFIRM'
-  group = 'Workflow Management'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Confirm'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Bekræft'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
 resource configservice_label workflow_editor_dry_run_dialog_checked_steps {
   key = 'WORKFLOW_EDITOR_DRY_RUN_DIALOG_CHECKED_STEPS'
   group = 'Workflow Management'
@@ -2073,22 +2041,6 @@ resource configservice_label workflow_editor_flow_editor_remove_connection {
     },
     {
       default_translation = 'Fjern forbindelsen'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
-resource configservice_label workflow_editor_key_value_string_input_key {
-  key = 'WORKFLOW_EDITOR_KEY_VALUE_STRING_INPUT_KEY'
-  group = 'Workflow Management'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Key'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Key'
       language_id = data.language.danish.id
     }
   ]

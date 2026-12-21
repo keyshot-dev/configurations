@@ -542,22 +542,6 @@ resource configservice_label input_combo_value_disabled {
   ]
 }
 
-resource configservice_label input_money_disabled {
-  key = 'INPUT_MONEY_DISABLED'
-  group = 'Inputs'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = ''
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = ''
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
 resource configservice_label input_edit_multi_combo_disabled {
   key = 'INPUT_EDIT_MULTI_COMBO_DISABLED'
   group = 'Inputs'

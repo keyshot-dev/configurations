@@ -3856,38 +3856,6 @@ resource configservice_label selected_assets_settings_section_header_description
   ]
 }
 
-resource configservice_label asset_card_settings_remove_action_tooltip {
-  key = 'ASSET_CARD_SETTINGS_REMOVE_ACTION_TOOLTIP'
-  group = 'Settings'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Move to more menu'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Flyt til mere-menuen'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
-resource configservice_label asset_card_settings_add_action_tooltip {
-  key = 'ASSET_CARD_SETTINGS_ADD_ACTION_TOOLTIP'
-  group = 'Settings'
-  product_id = resource.configservice_product.media_manager_5.id
-  default_label_values = [
-    {
-      default_translation = 'Move to asset card'
-      language_id = data.language.english.id
-    },
-    {
-      default_translation = 'Flyt til assetkort'
-      language_id = data.language.danish.id
-    }
-  ]
-}
-
 resource configservice_label asset_card_settings_more_actions_subheader {
   key = 'ASSET_CARD_SETTINGS_MORE_ACTIONS_SUBHEADER'
   group = 'Settings'
