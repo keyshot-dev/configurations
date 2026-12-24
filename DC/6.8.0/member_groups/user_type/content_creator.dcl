@@ -36,6 +36,10 @@ resource member_group content_creator {
             constant = 'Is_Global_Share_Recipient'
         }, {
             constant = 'Can_Share_Globally'
+        }, {
+            constant = 'ProjectsRead'
+        }, {
+            constant = 'ProjectsCrud'
         }]
     autolink = {
         item_guid = 'ed672267-2724-47d7-acbe-527f875445bc'

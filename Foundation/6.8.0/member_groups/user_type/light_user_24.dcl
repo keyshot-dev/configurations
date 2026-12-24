@@ -49,6 +49,8 @@ patch member_group light_user_patch {
             constant = 'Is_Global_Share_Recipient'
         }, {
             constant = 'Can_Share_Globally'
+        }, {
+            constant = 'ProjectsRead'
         }]
     is_visible_to_end_users = false
 }

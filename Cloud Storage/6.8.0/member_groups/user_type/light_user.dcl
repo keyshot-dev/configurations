@@ -63,6 +63,8 @@ patch member_group light_user {
             constant = 'Is_Global_Share_Recipient'
         }, {
             constant = 'Can_Share_Globally'
+        }, {
+            constant = 'ProjectsRead'
         }]
 }
 
