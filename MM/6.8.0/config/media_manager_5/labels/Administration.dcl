@@ -6142,6 +6142,38 @@ resource configservice_label administration_tools_api_keys_section_create_hint {
   ]
 }
 
+resource configservice_label administration_tools_api_keys_section_owner_cannot_create {
+  key = 'ADMINISTRATION_TOOLS_API_KEYS_SECTION_OWNER_CANNOT_CREATE'
+  group = 'administration-tools - api-keys'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'This user can\'t create or change API keys. Their existing keys can still be deleted.'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'Denne bruger kan ikke oprette eller ændre API-nøgler. Brugerens eksisterende nøgler kan stadig slettes.'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
+resource configservice_label administration_tools_api_keys_section_save_forbidden {
+  key = 'ADMINISTRATION_TOOLS_API_KEYS_SECTION_SAVE_FORBIDDEN'
+  group = 'administration-tools - api-keys'
+  product_id = resource.configservice_product.media_manager_5.id
+  default_label_values = [
+    {
+      default_translation = 'The API key was not saved: this user isn\'t allowed to create or change API keys'
+      language_id = data.language.english.id
+    },
+    {
+      default_translation = 'API-nøglen blev ikke gemt: denne bruger må ikke oprette eller ændre API-nøgler'
+      language_id = data.language.danish.id
+    }
+  ]
+}
+
 resource configservice_label administration_tools_api_keys_section_delete_confirm_title {
   key = 'ADMINISTRATION_TOOLS_API_KEYS_SECTION_DELETE_CONFIRM_TITLE'
   group = 'administration-tools - api-keys'

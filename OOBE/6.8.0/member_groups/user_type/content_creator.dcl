@@ -98,6 +98,8 @@ patch member_group content_creator_patch {
             constant = 'Is_Global_Share_Recipient'
         }, {
             constant = 'Can_Share_Globally'
+        }, {
+            constant = 'Can_Create_Api_Keys'
         }]
     name = 'Content creator (profile)'
 }
