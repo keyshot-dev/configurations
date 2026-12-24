@@ -170,6 +170,10 @@ patch member_group administrator_patch {
             constant = 'Is_Global_Share_Recipient'
         }, {
             constant = 'Can_Share_Globally'
+        }, {
+            constant = 'ProjectsRead'
+        }, {
+            constant = 'ProjectsCrud'
         }]
 }
 

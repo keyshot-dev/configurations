@@ -81,6 +81,10 @@ patch member_group content_creator {
             constant = 'Is_Global_Share_Recipient'
         }, {
             constant = 'Can_Share_Globally'
+        }, {
+            constant = 'ProjectsRead'
+        }, {
+            constant = 'ProjectsCrud'
         }]
 }
 

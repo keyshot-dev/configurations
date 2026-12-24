@@ -58,6 +58,8 @@ patch member_group light_user_patch {
             constant = 'Is_Global_Share_Recipient'
         }, {
             constant = 'Can_Share_Globally'
+        }, {
+            constant = 'ProjectsRead'
         }]
     name = 'Light user (profile)'
 }

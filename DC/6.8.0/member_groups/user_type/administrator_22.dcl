@@ -148,6 +148,10 @@ resource member_group administrator_22 {
             constant = 'Is_Global_Share_Recipient'
         }, {
             constant = 'Can_Share_Globally'
+        }, {
+            constant = 'ProjectsRead'
+        }, {
+            constant = 'ProjectsCrud'
         }]
     autolink = {
         item_guid = '58efafcb-4ce9-43d0-b413-b842fbccb576'
